@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ExploreNow - Travel Agency</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <button id="scrollTopBtn">↑</button>
+
+  <header>
+    <div class="logo">ExploreNow</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-buttons">
+      <button class="btn book-btn">Book Now</button>
+      <button id="darkModeToggle">🌙</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Discover the World with ExploreNow</h1>
+    <form id="searchForm">
+      <input type="text" id="destination" placeholder="Destination" required>
+      <input type="date" id="date" required>
+      <input type="number" id="budget" placeholder="Budget $" required>
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <section id="destinations" class="section">
+    <h2>Top Destinations</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://th.bing.com/th/id/R.4dbbc92557595a13272d0c8c2b92cd24?rik=pv4rN2O13tXuGw&pid=ImgRaw&r=0" alt="Paris">
+        <h3>Paris</h3>
+        <p>The city of lights and romance.</p>
+      </div>
+      <div class="card">
+        <img src="https://th.bing.com/th/id/R.f51ca9aaa6cf35206c10c0946478ac35?rik=ow1SUntfAUbmRA&pid=ImgRaw&r=0" alt="Bali">
+        <h3>Bali</h3>
+        <p>Tropical beaches and serenity await.</p>
+      </div>
+      <div class="card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.XdFdrtf_BtKmDqSQKKWUvQHaEo?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tokyo">
+        <h3>Tokyo</h3>
+        <p>Experience technology and tradition.</p>
+      </div>
+      <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.47PWECapvYRk67cEzD0uDAHaEo?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="New York">
+        <h3>New York</h3>
+        <p>The city that never sleeps.</p>
+      </div>
+      <div class="card">
+        <img src="https://thfvnext.bing.com/th/id/OIP.l-zWEMgFva_m5I0UGop2iwHaEK?o=7&cb=thfvnextrm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Rome">
+        <h3>Rome</h3>
+        <p>Discover ancient history and culture.</p>
+      </div>
+      <div class="card">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.tT_P-NR-qq1g73W9OHvrJwHaEo?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Sydney">
+        <h3>Sydney</h3>
+        <p>Iconic beaches and skyline.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" class="section">
+    <h2>Travel Packages</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Europe Explorer</h3>
+        <p>10 Days | Paris, Rome, Berlin</p>
+        <p><strong>From $1,499</strong></p>
+      </div>
+      <div class="card">
+        <h3>Asian Adventure</h3>
+        <p>7 Days | Tokyo, Bangkok, Bali</p>
+        <p><strong>From $1,299</strong></p>
+      </div>
+      <div class="card">
+        <h3>USA Highlights</h3>
+        <p>14 Days | NY, Vegas, LA</p>
+        <p><strong>From $1,999</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="grid testimonials">
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sarah">
+        <h4>Sarah</h4>
+        <p>"Absolutely loved my Bali trip. ExploreNow handled everything perfectly!"</p>
+      </div>
+      <div class="testimonial">
+        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="John">
+        <h4>John</h4>
+        <p>"Highly recommended! Great support and amazing deals."</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-content">
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <p>Email: coretech@explorenow.com</p>
+        <p>Phone: +123 456 7890</p>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <p>🌐 📘 🐦 📸</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
